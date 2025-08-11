@@ -1,0 +1,172 @@
+{
+	"id": "c4b95433-144e-476c-85ce-c26ea77a1d14",
+	"name": "API - ServeRest",
+	"timestamp": "2025-08-11T15:02:46.813Z",
+	"collection_id": "42627322-a12dc03a-1d40-4c8c-b5b5-ed71b9f1bc9f",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 2,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-08-11T15:02:44.203Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "410f55a6-91b0-4fa0-91cc-e1b49c81b160",
+			"name": "criarUsuario",
+			"url": "https://serverest.dev/usuarios",
+			"time": 222,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				222
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "7b96e14e-6e25-4ebc-803c-b8305739b166",
+			"name": "login",
+			"url": "https://serverest.dev/login",
+			"time": 184,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status 200": true
+			},
+			"testPassFailCounts": {
+				"Status 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				184
+			],
+			"allTests": [
+				{
+					"Status 200": true
+				}
+			]
+		},
+		{
+			"id": "b57f838a-4506-41e0-904e-8af5c52dd57e",
+			"name": "listarUsuario",
+			"url": "https://serverest.dev/usuarios",
+			"time": 200,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				200
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "9b30b9f3-ebd4-4c80-b271-9ce067d24e57",
+			"name": "buscarUsuarioID",
+			"url": "https://serverest.dev/usuarios/aVrYP4o1EWOob0Al",
+			"time": 190,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				190
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "c772dc12-df88-4caf-aaa8-efca7fb1928b",
+			"name": "atualizarUsuario",
+			"url": "https://serverest.dev/usuarios/aVrYP4o1EWOob0Al",
+			"time": 180,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				180
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "4674012f-c634-44f6-9884-d9bb3a492236",
+			"name": "excluirUsuario",
+			"url": "https://serverest.dev/usuarios/aVrYP4o1EWOob0Al",
+			"time": 202,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status 200": true
+			},
+			"testPassFailCounts": {
+				"Status 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				202
+			],
+			"allTests": [
+				{
+					"Status 200": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1178,
+	"collection": {
+		"requests": [
+			{
+				"id": "410f55a6-91b0-4fa0-91cc-e1b49c81b160",
+				"method": "POST"
+			},
+			{
+				"id": "7b96e14e-6e25-4ebc-803c-b8305739b166",
+				"method": "POST"
+			},
+			{
+				"id": "b57f838a-4506-41e0-904e-8af5c52dd57e",
+				"method": "GET"
+			},
+			{
+				"id": "9b30b9f3-ebd4-4c80-b271-9ce067d24e57",
+				"method": "GET"
+			},
+			{
+				"id": "c772dc12-df88-4caf-aaa8-efca7fb1928b",
+				"method": "PUT"
+			},
+			{
+				"id": "4674012f-c634-44f6-9884-d9bb3a492236",
+				"method": "DELETE"
+			}
+		]
+	}
+}
